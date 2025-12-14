@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Creative Cybersecurity Roadmap with Shields</title>
+<!-- Google Fonts for style -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" />
+<!-- Font Awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+<style>
+  body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #e0eafc, #cfdef3);
+    color: #333;
+  }
+
+  /* Header with two shields and engaging style */
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #2c3e50;
+    color: #fff;
+    padding: 30px 20px;
+    font-size: 2em;
+    font-weight: 700;
+    letter-spacing: 2px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* Shields styling with animation */
+  .shield {
+    font-size: 3em;
+    margin: 0 15px;
+    animation: bounce 2s infinite;
+    cursor: pointer;
+    transition: transform 0.3s, color 0.3s;
+  }
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+  /* Hover effect on shields */
+  .shield:hover {
+    color: #f39c12;
+    transform: scale(1.2);
+  }
+
+  /* Title text between shields */
+  .title-text {
+    margin: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* Roadmap styles */
+  .roadmap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    position: relative;
+  }
+
+  .timeline-line {
+    position: absolute;
+    top: 50px;
+    bottom: 50px;
+    width: 4px;
+    background-color: #2980b9;
+    opacity: 0.5;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  /* Step container styles */
+  .step {
+    background: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    max-width: 750px;
+    width: 90%;
+    margin: 40px 0;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .step:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+  }
+
+  /* Icon circle for each step */
+  .icon-circle {
+    flex-shrink: 0;
+    width: 70px;
+    height: 70px;
+    background-color: #2980b9;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 2.2em;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  }
+  .step:hover .icon-circle {
+    background-color: #3498db;
+  }
+
+  /* Content styles inside each step */
+  .content {
+    width: 100%;
+  }
+  .content h3 {
+    margin: 0 0 10px;
+    color: #2c3e50;
+  }
+  .content p {
+    margin: 0 0 10px;
+    font-size: 1em;
+  }
+
+  /* Subtopics list */
+  ul.subtopics {
+    padding-left: 20px;
+    margin: 10px 0;
+    list-style: disc inside;
+  }
+
+  /* Container for project buttons */
+  .projects-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  /* Style for project/activity buttons with icons */
+  .project-btn {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border: 2px solid #2980b9;
+    border-radius: 8px;
+    padding: 8px 12px;
+    text-decoration: none;
+    color: #2980b9;
+    font-weight: 600;
+    transition: background-color 0.3s, color 0.3s, transform 0.2s;
+  }
+  .project-btn:hover {
+    background-color: #2980b9;
+    color: #fff;
+    transform: translateY(-2px);
+  }
+  .project-btn i {
+    margin-right: 8px;
+    font-size: 1.2em;
+  }
+
+  /* YouTube link button style */
+  .youtube-btn {
+    display: inline-block;
+    padding: 8px 15px;
+    background-color: #e74c3c;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+  }
+  .youtube-btn:hover {
+    background-color: #c0392b;
+  }
+
+  /* Responsive styles */
+  @media(max-width: 700px) {
+    .step {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+
+  /* Fade-in animation for steps */
+  .fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 1s forwards;
+  }
+  @keyframes fadeInUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <i class="fas fa-shield-alt shield"></i>
+  <div class="title-text">Cybersecurity Roadmap</div>
+  <i class="fas fa-shield-alt shield"></i>
+</header>
+
+<div class="roadmap">
+  <div class="timeline-line"></div>
+
+  <!-- Step 1 -->
+  <div class="step fade-in" style="animation-delay: 0.2s;">
+    <div class="icon-circle"><i class="fas fa-info-circle"></i></div>
+    <div class="content">
+      <h3>Introduction to Cybersecurity</h3>
+      <p>Gain foundational knowledge about cybersecurity, its importance, and common threats.</p>
+      <ul class="subtopics">
+        <li>What is Cybersecurity?</li>
+        <li>Types of Threats & Attacks</li>
+        <li>Core Principles: Confidentiality, Integrity, Availability</li>
+      </ul>
+      <div class="activities">
+        <strong>Projects & Side Activities:</strong>
+        <div class="projects-container">
+          <a class="project-btn" href="https://cybrary.it/blog/what-is-cybersecurity/" target="_blank">
+            <i class="fas fa-book"></i>Read Articles
+          </a>
+          <a class="project-btn" href="https://canvas.app/your-presentation" target="_blank">
+            <i class="fas fa-chalkboard-teacher"></i>Create Presentation
+          </a>
+        </div>
+      </div>
+      <a class="youtube-btn" href="https://www.youtube.com/watch?v=8UhWQf8zM8g" target="_blank">Watch on YouTube</a>
+    </div>
+  </div>
+
+  <!-- Step 2 -->
+  <div class="step fade-in" style="animation-delay: 0.4s;">
+    <div class="icon-circle"><i class="fas fa-network-wired"></i></div>
+    <div class="content">
+      <h3>Network Security</h3>
+      <p>Learn how to protect data in transit, set up firewalls, VPNs, and detect intrusions.</p>
+      <ul class="subtopics">
+        <li>Firewalls & NAT</li>
+        <li>Virtual Private Networks (VPNs)</li>
+        <li>Intrusion Detection & Prevention Systems (IDS/IPS)</li>
+        <li>Secure Network Design</li>
+      </ul>
+      <div class="activities">
+        <strong>Projects & Side Activities:</strong>
+        <div class="projects-container">
+          <a class="project-btn" href="https://pfsense.org/" target="_blank">
+            <i class="fas fa-server"></i>Set up pfSense
+          </a>
+          <a class="project-btn" href="https://www.cybrary.it/course/network-defense/" target="_blank">
+            <i class="fas fa-shield-alt"></i>Config VPNs & Firewalls
+          </a>
+          <a class="project-btn" href="https://tryhackme.com/room/networking" target="_blank">
+            <i class="fas fa-flag"></i>Join CTF Challenges
+          </a>
+        </div>
+      </div>
+      <a class="youtube-btn" href="https://www.youtube.com/watch?v=9B7U8wBJwJ0" target="_blank">Watch on YouTube</a>
+    </div>
+  </div>
+
+  <!-- Step 3 -->
+  <div class="step fade-in" style="animation-delay: 0.6s;">
+    <div class="icon-circle"><i class="fas fa-lock"></i></div>
+    <div class="content">
+      <h3>Cryptography</h3>
+      <p>Understand encryption algorithms, hashing, digital signatures, and secure protocols.</p>
+      <ul class="subtopics">
+        <li>Symmetric & Asymmetric Encryption</li>
+        <li>Hashing & Message Authentication</li>
+        <li>SSL/TLS Protocols</li>
+        <li>Public Key Infrastructure (PKI)</li>
+      </ul>
+      <div class="activities">
+        <strong>Projects & Side Activities:</strong>
+        <div class="projects-container">
+          <a class="project-btn" href="https://cryptography.io/" target="_blank">
+            <i class="fas fa-code"></i>Python Encryption Scripts
+          </a>
+          <a class="project-btn" href="https://letsencrypt.org/" target="_blank">
+            <i class="fas fa-certificate"></i>Set up PKI
+          </a>
+          <a class="project-btn" href="https://hashcat.net/hashtoolkit/" target="_blank">
+            <i class="fas fa-hashtag"></i>Crack Hashes Online
+          </a>
+        </div>
+      </div>
+      <a class="youtube-btn" href="https://www.youtube.com/watch?v=4xVfKzE3k30" target="_blank">Watch on YouTube</a>
+    </div>
+  </div>
+
+  <!-- Step 4 -->
+  <div class="step fade-in" style="animation-delay: 0.8s;">
+    <div class="icon-circle"><i class="fas fa-user-secret"></i></div>
+    <div class="content">
+      <h3>Ethical Hacking & Penetration Testing</h3>
+      <p>Learn tools and techniques to find vulnerabilities ethically before attackers do.</p>
+      <ul class="subtopics">
+        <li>Reconnaissance & Footprinting</li>
+        <li>Scanning & Enumeration</li>
+        <li>Exploitation & Post-Exploitation</li>
+        <li>Reporting & Mitigation</li>
+      </ul>
+      <div class="activities">
+        <strong>Projects & Side Activities:</strong>
+        <div class="projects-container">
+          <a class="project-btn" href="https://www.vulnweb.com/" target="_blank">
+            <i class="fas fa-exclamation-triangle"></i>Explore Vulnerable VM
+          </a>
+          <a class="project-btn" href="https://www.offensive-security.com/metasploit-unleashed/" target="_blank">
+            <i class="fas fa-tools"></i>Practice with Metasploit
+          </a>
+          <a class="project-btn" href="https://tryhackme.com/" target="_blank">
+            <i class="fas fa-flag"></i>Join CTFs & Hackathons
+          </a>
+        </div>
+      </div>
+      <a class="youtube-btn" href="https://www.youtube.com/watch?v=IW0p8W8jHkA" target="_blank">Watch on YouTube</a>
+    </div>
+  </div>
+
+  <!-- Step 5 -->
+  <div class="step fade-in" style="animation-delay: 1s;">
+    <div class="icon-circle"><i class="fas fa-shield-alt"></i></div>
+    <div class="content">
+      <h3>Security Operations & Incident Response</h3>
+      <p>Set up monitoring, analyze logs, respond to incidents, and improve defenses.</p>
+      <ul class="subtopics">
+        <li>SIEM & Log Analysis</li>
+        <li>Incident Response Lifecycle</li>
+        <li>Threat Hunting</li>
+        <li>Security Policies & Training</li>
+      </ul>
+      <div class="activities">
+        <strong>Projects & Side Activities:</strong>
+        <div class="projects-container">
+          <a class="project-btn" href="https://elk.apache.org/" target="_blank">
+            <i class="fas fa-server"></i>Deploy ELK Stack
+          </a>
+          <a class="project-btn" href="https://attack.mitre.org/" target="_blank">
+            <i class="fas fa-bug"></i>Simulate Incidents
+          </a>
+          <a class="project-btn" href="https://kali.training/" target="_blank">
+            <i class="fas fa-database"></i>Analyze Logs
+          </a>
+        </div>
+      </div>
+      <a class="youtube-btn" href="https://www.youtube.com/watch?v=2T-4V7sOphk" target="_blank">Watch on YouTube</a>
+    </div>
+  </div>
+
+  <!-- Step 6 -->
+  <div class="step fade-in" style="animation-delay: 1.2s;">
+    <div class="icon-circle"><i class="fas fa-file-contract"></i></div>
+    <div class="content">
+      <h3>Compliance & Regulations</h3>
+      <p>Learn about GDPR, HIPAA, PCI DSS, and how organizations ensure legal compliance.</p>
+      <ul class="subtopics">
+        <li>Data Privacy Laws</li>
+        <li>Security Frameworks (ISO, NIST)</li>
+        <li>Audit & Compliance Processes</li>
+      </ul>
+      <div class="activities">
+        <strong>Projects & Side Activities:</strong>
+        <div class="projects-container">
+          <a class="project-btn" href="https://gdpr.eu/" target="_blank">
+            <i class="fas fa-user-shield"></i>Review GDPR Cases
+          </a>
+          <a class="project-btn" href="https://www.iso.org/isoiec-27001-information-security.html" target="_blank">
+            <i class="fas fa-shield-alt"></i>Create Compliance Checklist
+          </a>
+        </div>
+      </div>
+      <a class="youtube-btn" href="https://www.youtube.com/watch?v=V4j7S7Kv7t4" target="_blank">Watch on YouTube</a>
+    </div>
+  </div>
+
+  <!-- Step 7 -->
+  <div class="step fade-in" style="animation-delay: 1.4s;">
+    <div class="icon-circle"><i class="fas fa-cloud"></i></div>
+    <div class="content">
+      <h3>Cloud Security</h3>
+      <p>Protect cloud environments, manage identities, and secure data in AWS, Azure, GCP.</p>
+      <ul class="subtopics">
+        <li>Identity & Access Management (IAM)</li>
+        <li>Securing Cloud Storage & Data</li>
+        <li>Cloud-Specific Threats & Mitigations</li>
+      </ul>
+      <div class="activities">
+        <strong>Projects & Side Activities:</strong>
+        <div class="projects-container">
+          <a class="project-btn" href="https://aws.amazon.com/free/" target="_blank">
+            <i class="fas fa-umbrella-beach"></i>Set up AWS Free Tier
+          </a>
+          <a class="project-btn" href="https://docs.microsoft.com/en-us/azure/security/fundamentals/identity-management" target="_blank">
+            <i class="fas fa-id-badge"></i>Implement MFA
+          </a>
+          <a class="project-btn" href="https://cloud.google.com/security" target="_blank">
+            <i class="fas fa-cloud-upload-alt"></i>Audit Cloud Permissions
+          </a>
+        </div>
+      </div>
+      <a class="youtube-btn" href="https://www.youtube.com/watch?v=0JY2pl4gk7A" target="_blank">Watch on YouTube</a>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Animate steps on scroll
+  const faders = document.querySelectorAll('.fade-in');
+
+  const appearOptions = {
+    threshold: 0,
+    rootMargin: "0px 0px -50px 0px"
+  };
+
+  const appearOnScroll = new IntersectionObserver(function(entries, appearOnScroll) {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) {
+        return;
+      } else {
+        entry.target.classList.add('visible');
+        appearOnScroll.unobserve(entry.target);
+      }
+    });
+  }, appearOptions);
+
+  faders.forEach(fader => {
+    appearOnScroll.observe(fader);
+  });
+</script>
+
+</body>
+</html>

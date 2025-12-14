@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI & Tech Info</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-image: url("white ground.jpg"); 
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+        .question {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 1.8em;
+            color: #34495e;
+        }
+
+        .question a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .sections {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 50px;
+        }
+
+        .section {
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            width: 300px;
+            margin: 20px;
+            padding: 30px;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .section:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            background-color: #ffffff;
+        }
+
+        .section h2 {
+            font-size: 2em;
+            margin-bottom: 15px;
+            color: #2980b9;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .icon-link {
+            color: #3498db;
+            font-size: 1.5em;
+            transition: color 0.3s;
+        }
+
+        .icon-link:hover {
+            color: #2c3e50;
+        }
+
+        .section p {
+            font-size: 1.2em;
+            line-height: 1.6;
+            color: #555;
+        }
+
+        @media(max-width: 900px) {
+            .sections {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Discover the World of Tech & AI</h1>
+
+    <div class="question">
+        <a href="mero.html"><p>Are you a beginner? Click Here</p></a>
+    </div>
+
+    <div class="sections">
+        <div class="section">
+            <h2>
+                Data Science
+                <a href="data.html" target="_blank" class="icon-link" title="Learn more about Data Science">
+                    <i class="fas fa-chart-bar"></i>
+                </a>
+            </h2>
+            <p>Learn how to interpret and visualize data to make informed decisions and uncover insights.</p>
+        </div>
+
+        <div class="section">
+            <h2>
+                Software
+                <a href="software.html" target="_blank" class="icon-link" title="Learn more about Software">
+                    <i class="fas fa-code"></i>
+                </a>
+            </h2>
+            <p>Explore programming, app development, and software engineering basics to build innovative solutions.</p>
+        </div>
+
+        <div class="section">
+            <h2>
+                Cybersecurity
+                <a href="seq.html" target="_blank" class="icon-link" title="Learn more about Cybersecurity">
+                    <i class="fas fa-shield-alt"></i>
+                </a>
+            </h2>
+            <p>Understand how to protect systems, detect threats, and ensure online safety and privacy.</p>
+        </div>
+
+        <div class="section">
+            <h2>
+                Artificial Intelligence
+                <a href="ai.html" target="_blank" class="icon-link" title="Learn more about AI">
+                    <i class="fas fa-robot"></i>
+                </a>
+            </h2>
+            <p>Delve into artificial intelligence concepts, machine learning, and automation for the future.</p>
+        </div>
+    </div>
+</body>
+</html>

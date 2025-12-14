@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>🖥️ Beginner's CS Guide</title>
+<!-- Google Fonts for a sleek look -->
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Raleway&display=swap" rel="stylesheet" />
+<style>
+  body {
+    margin: 0;
+    font-family: 'Raleway', sans-serif;
+    background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);
+    color: #333;
+    line-height: 1.6;
+  }
+  header {
+    background: rgba(255, 255, 255, 0.8);
+    padding: 40px 20px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    position: relative;
+    overflow: hidden;
+  }
+  header h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 3em;
+    margin: 0;
+    color: #222;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  header h1 span {
+    font-size: 2em;
+    margin-right: 15px;
+  }
+  header p {
+    font-size: 1.2em;
+    margin-top: 10px;
+    color: #555;
+  }
+  section {
+    padding: 50px 20px;
+    max-width: 1200px;
+    margin: auto;
+  }
+  /* Make the "What Should You Do" section background white */
+  #steps {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 40px 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  }
+  h2 {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 30px;
+    color: #222;
+  }
+  .steps {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+  }
+  .step {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border-radius: 20px;
+    padding: 25px;
+    width: 280px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    text-align: center;
+    color: #fff;
+    transition: all 0.3s ease;
+  }
+  .step:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+    cursor: pointer;
+  }
+  .step-icon {
+    font-size: 3em;
+    margin-bottom: 15px;
+  }
+  /* CS-themed icons (like </>, code brackets, etc.) */
+  .icon-code { font-family: 'Courier New', monospace; font-size: 3em; color: #ffd700; }
+  .icon-shield { font-family: 'Arial Black', sans-serif; font-size: 3em; color: #00ffcc; }
+  .icon-gear { font-family: 'Arial', sans-serif; font-size: 3em; color: #ff66cc; }
+  .icon-network { font-family: 'Arial', sans-serif; font-size: 3em; color: #ffcc00; }
+
+  h3 {
+    margin-bottom: 10px;
+    font-size: 1.4em;
+  }
+  p {
+    font-size: 1em;
+  }
+  /* Videos section styling */
+  .videos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+  }
+  .video-card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+  }
+  .video-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+  }
+  .video-thumbnail {
+    width: 100%;
+    display: block;
+  }
+  .video-info {
+    padding: 15px;
+    background-color: #f0f0f0;
+  }
+  .video-title {
+    font-size: 1.2em;
+    margin-bottom: 8px;
+    color: #222;
+  }
+  a.button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #ff6a00;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+  }
+  a.button:hover {
+    background-color: #e65c00;
+    transform: scale(1.05);
+  }
+  footer {
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    margin-top: 50px;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.2);
+    animation: pulse 3s infinite alternate;
+  }
+  footer p {
+    font-size: 1.2em;
+    margin: 0;
+    color: #fff;
+  }
+
+  /* Floating CS emojis in header for a fun effect */
+  .emoji {
+    position: absolute;
+    font-size: 2em;
+    animation: floatUp 10s linear infinite;
+  }
+  @keyframes floatUp {
+    0% { transform: translateY(100%) rotate(0deg); opacity: 0; }
+    50% { opacity: 1; }
+    100% { transform: translateY(-100%) rotate(360deg); opacity: 0; }
+  }
+  /* Different positions and delays for floating emojis for variety */
+  .emoji:nth-child(1) { left: 10%; top: 80%; animation-delay: 0s; }
+  .emoji:nth-child(2) { left: 80%; top: 70%; animation-delay: 2s; }
+  .emoji:nth-child(3) { left: 50%; top: 90%; animation-delay: 4s; }
+  .emoji:nth-child(4) { left: 20%; top: 85%; animation-delay: 1s; }
+  .emoji:nth-child(5) { left: 90%; top: 75%; animation-delay: 3s; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>
+    <span>🖥️</span> Beginner's CS Guide
+  </h1>
+  <p>Get started with style! Follow these steps and watch awesome videos to become a coding pro.</p>
+  <!-- CS-themed floating emojis for fun -->
+  <div class="emoji">🧑‍💻</div>
+  <div class="emoji">💡</div>
+  <div class="emoji">🤖</div>
+  <div class="emoji">🧠</div>
+  <div class="emoji">📝</div>
+</header>
+
+<section id="steps">
+  <h2>What Should You Do as a Beginner?</h2>
+  <div id="steps">
+    <div class="steps">
+      <div class="step">
+        <div class="step-icon">📖</div>
+        <h3>Learn the Basics</h3>
+        <p>Master fundamental concepts like algorithms, data structures, and programming languages with engaging tutorials.</p>
+      </div>
+      <div class="step">
+        <div class="step-icon">💻</div>
+        <h3>Practice Coding</h3>
+        <p>Enhance your skills by coding daily on platforms like LeetCode, Codewars, or building mini-projects.</p>
+      </div>
+      <div class="step">
+        <div class="step-icon">🎥</div>
+        <h3>Watch Tutorials</h3>
+        <p>Learn visually from top YouTube channels and courses for quick understanding and motivation.</p>
+      </div>
+      <div class="step">
+        <div class="step-icon">🤝</div>
+        <h3>Join Communities</h3>
+        <p>Participate in online forums, Discord groups, and hackathons to grow and learn collaboratively.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="videos">
+  <h2>Awesome Videos to Jumpstart Your Learning</h2>
+  <div class="videos">
+    <!-- Video 1 -->
+    <div class="video-card">
+      <a href="https://www.youtube.com/watch?v=8mAITcNt710" target="_blank">
+        <img class="video-thumbnail" src="https://img.youtube.com/vi/8mAITcNt710/hqdefault.jpg" alt="CS50 Harvard" />
+      </a>
+      <div class="video-info">
+        <div class="video-title">CS50's Introduction to Computer Science</div>
+        <a class="button" href="https://www.youtube.com/watch?v=8mAITcNt710" target="_blank">Watch Now</a>
+      </div>
+    </div>
+    <!-- Video 2 -->
+    <div class="video-card">
+      <a href="https://www.youtube.com/watch?v=VAcKXS_V_T8" target="_blank">
+        <img class="video-thumbnail" src="https://img.youtube.com/vi/VAcKXS_V_T8/hqdefault.jpg" alt="Learn Coding" />
+      </a>
+      <div class="video-info">
+        <div class="video-title">Learn How to Code for Beginners</div>
+        <a class="button" href="https://www.youtube.com/watch?v=VAcKXS_V_T8" target="_blank">Watch Now</a>
+      </div>
+    </div>
+    <!-- Video 3 -->
+    <div class="video-card">
+      <a href="https://www.youtube.com/watch?v=6ZfuNTqbHE8" target="_blank">
+        <img class="video-thumbnail" src="https://img.youtube.com/vi/6ZfuNTqbHE8/hqdefault.jpg" alt="Python Tutorial" />
+      </a>
+      <div class="video-info">
+        <div class="video-title">Python Programming for Beginners</div>
+        <a class="button" href="https://www.youtube.com/watch?v=6ZfuNTqbHE8" target="_blank">Watch Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Start coding in style! 🚀</p>
+</footer>
+
+</body>
+</html>

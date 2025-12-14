@@ -1,0 +1,90 @@
+body {
+    background-color: #0a0a1a; /* Dark, futuristic background */
+    color: #f0f0f0; /* Light text color for contrast */
+    font-family: 'Roboto', sans-serif; /* Modern, clean font */
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+/* Main container for text and image */
+#container {
+    display: flex; /* This makes the text and image inline */
+    align-items: center; /* Vertically aligns content */
+    justify-content: center; /* Horizontally centers content */
+    gap: 50px; /* Adds space between the text and the image */
+    width: 90%;
+    max-width: 1200px;
+    margin-bottom: 30px;
+}
+
+/* Text content styling */
+#text-content {
+    flex: 1; /* Allows the text block to take up available space */
+}
+
+/* Subheading style */
+h2 {
+    font-size: 1.8rem; /* Larger font size */
+    color: #a0a0c0; /* Softer, secondary color */
+    font-weight: 300; /* Lighter font weight */
+    margin-bottom: 0;
+}
+
+/* Main heading style */
+h1 {
+    font-size: 4.5rem; /* Much larger for impact */
+    font-weight: 700;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+/* Highlighted part of the main heading */
+#name {
+    color: #00d1ff; /* Bright, appealing highlight color */
+}
+
+/* Paragraph styling */
+p {
+    font-size: 1.2rem; /* Bigger paragraph text */
+    line-height: 1.6; /* Increased spacing for readability */
+    max-width: 600px;
+}
+
+/* Highlighted spans within the paragraph */
+p span {
+    color: #00d1ff;
+    opacity: 0.9;
+}
+
+/* Image styling */
+#img1 {
+    max-width: 450px; /* Controls the image size */
+    width: 100%;
+    height: auto;
+    border-radius: 15px; /* Softens the image corners */
+    box-shadow: 0 0 25px rgba(0, 209, 255, 0.5); /* Adds a futuristic glow */
+}
+
+/* Button styling */
+#bottom button {
+    background: linear-gradient(90deg, #00d1ff, #006eff); /* Appealing gradient */
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border-radius: 50px; /* Rounded button */
+    cursor: pointer;
+    transition: all 0.3s ease; /* Smooth transition for hover effect */
+    box-shadow: 0 0 15px rgba(0, 209, 255, 0.4);
+}
+
+/* Button hover effect */
+#bottom button:hover {
+    transform: scale(1.05); /* Slightly enlarges the button on hover */
+    box-shadow: 0 0 25px rgba(0, 209, 255, 0.8);
+}

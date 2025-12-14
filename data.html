@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Data Science Roadmap</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+<style>
+  body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #e0eafc, #cfdef3);
+    color: #333;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #2c3e50;
+    color: #fff;
+    padding: 30px 20px;
+    font-size: 2em;
+    font-weight: 700;
+  }
+  .shield { font-size: 3em; margin: 0 15px; animation:bounce 2s infinite; cursor:pointer; }
+  @keyframes bounce { 0%,100%{transform:translateY(0);} 50%{transform:translateY(-10px);} }
+  .roadmap { display:flex; flex-direction:column; align-items:center; padding:40px 20px; position:relative; }
+  .timeline-line { position:absolute; width:4px; background:#2980b9; opacity:.5; top:50px; bottom:50px; left:50%; transform:translateX(-50%); }
+  .step { background:#fff; border-radius:15px; padding:20px; width:90%; max-width:750px; margin:40px 0; box-shadow:0 8px 20px rgba(0,0,0,0.1); }
+  .icon-circle {
+    width:70px; height:70px; background:#2980b9; border-radius:50%; display:flex; align-items:center; justify-content:center; color:#fff; font-size:2em;
+  }
+  .project-btn, .youtube-btn {
+    display:inline-block; padding:8px 12px; margin-top:10px; border-radius:8px; text-decoration:none; font-weight:600;
+  }
+  .project-btn { border:2px solid #2980b9; color:#2980b9; }
+  .project-btn:hover { background:#2980b9; color:#fff; }
+  .youtube-btn { background:#e74c3c; color:#fff; }
+</style>
+</head>
+<body>
+
+<header>
+  <i class="fas fa-database shield"></i>
+  <div class="title-text">Data Science Roadmap</div>
+  <i class="fas fa-database shield"></i>
+</header>
+
+<div class="roadmap">
+  <div class="timeline-line"></div>
+
+  <!-- Step 1 -->
+  <div class="step">
+    <div class="icon-circle"><i class="fas fa-code"></i></div>
+    <div class="content">
+      <h3>Programming Basics</h3>
+      <p>Start with Python and learn how to manipulate data.</p>
+      <ul>
+        <li>Python Syntax</li>
+        <li>Numpy & Pandas</li>
+        <li>Data Cleaning</li>
+      </ul>
+      <a class="project-btn" href="#"><i class="fas fa-bug"></i>Clean a Dataset</a>
+      <a class="youtube-btn" href="https://www.youtube.com/watch?v=rfscVS0vtbw" target="_blank">Watch</a>
+    </div>
+  </div>
+
+  <!-- Step 2 -->
+  <div class="step">
+    <div class="icon-circle"><i class="fas fa-chart-line"></i></div>
+    <div class="content">
+      <h3>Statistics & Math</h3>
+      <p>Learn the math that powers machine learning.</p>
+      <ul>
+        <li>Probability</li>
+        <li>Statistics</li>
+        <li>Linear Algebra</li>
+      </ul>
+      <a class="project-btn" href="#"><i class="fas fa-calculator"></i>Analyze Data</a>
+      <a class="youtube-btn" href="https://www.youtube.com/watch?v=xxpc-HPKN28" target="_blank">Watch</a>
+    </div>
+  </div>
+
+  <!-- Step 3 -->
+  <div class="step">
+    <div class="icon-circle"><i class="fas fa-robot"></i></div>
+    <div class="content">
+      <h3>Machine Learning</h3>
+      <p>Build prediction systems and understand ML algorithms.</p>
+      <ul>
+        <li>Regression Models</li>
+        <li>Classification</li>
+        <li>Model Evaluation</li>
+      </ul>
+      <a class="project-btn" href="#"><i class="fas fa-brain"></i>Create ML Model</a>
+      <a class="youtube-btn" href="https://www.youtube.com/watch?v=Gv9_4yMHFhI" target="_blank">Watch</a>
+    </div>
+  </div>
+
+  <!-- Step 4 -->
+  <div class="step">
+    <div class="icon-circle"><i class="fas fa-chart-pie"></i></div>
+    <div class="content">
+      <h3>Data Visualization</h3>
+      <p>Make data understandable using charts and dashboards.</p>
+      <ul>
+        <li>Matplotlib</li>
+        <li>Seaborn</li>
+        <li>Power BI / Tableau</li>
+      </ul>
+      <a class="project-btn" href="#"><i class="fas fa-chart-bar"></i>Build Dashboard</a>
+      <a class="youtube-btn" href="https://www.youtube.com/watch?v=3Xc3CA655Y4" target="_blank">Watch</a>
+    </div>
+  </div>
+
+  <!-- Step 5 -->
+  <div class="step">
+    <div class="icon-circle"><i class="fas fa-cloud"></i></div>
+    <div class="content">
+      <h3>Deep Learning</h3>
+      <p>Use neural networks for advanced predictions.</p>
+      <ul>
+        <li>TensorFlow / PyTorch</li>
+        <li>Neural Networks</li>
+        <li>Computer Vision</li>
+      </ul>
+      <a class="project-btn" href="#"><i class="fas fa-cogs"></i>Create Neural Model</a>
+      <a class="youtube-btn" href="https://www.youtube.com/watch?v=aircAruvnKk" target="_blank">Watch</a>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Software Engineering Roadmap</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+<style>
+  body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #e0eafc, #cfdef3);
+    color: #333;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #2c3e50;
+    color: #fff;
+    padding: 30px 20px;
+    font-size: 2em;
+    font-weight: 700;
+    letter-spacing: 2px;
+  }
+  .shield { font-size: 3em; margin: 0 15px; animation: bounce 2s infinite; cursor: pointer; }
+  @keyframes bounce { 0%,100%{transform:translateY(0);} 50%{transform:translateY(-10px);} }
+  .shield:hover { color:#f39c12; transform:scale(1.2); }
+  .roadmap { display:flex; flex-direction:column; align-items:center; padding:40px 20px; position:relative; }
+  .timeline-line { position:absolute; top:50px; bottom:50px; width:4px; background:#2980b9; opacity:.5; left:50%; transform:translateX(-50%); }
+  .step {
+    background:#fff; border-radius:15px; padding:20px; max-width:750px; width:90%; margin:40px 0;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1); transition:.3s;
+  }
+  .step:hover { transform:translateY(-5px); box-shadow:0 12px 24px rgba(0,0,0,0.2); }
+  .icon-circle {
+    width:70px; height:70px; background:#2980b9; border-radius:50%; display:flex;
+    align-items:center; justify-content:center; color:#fff; font-size:2.2em; margin-bottom:15px;
+  }
+  .content h3 { margin:0 0 10px; color:#2c3e50; }
+  ul { padding-left:20px; }
+  .project-btn {
+    display:flex; align-items:center; padding:8px 12px; border:2px solid #2980b9; color:#2980b9;
+    border-radius:8px; margin-right:10px; margin-top:10px; text-decoration:none; font-weight:600; transition:.3s;
+  }
+  .project-btn:hover { background:#2980b9; color:#fff; }
+  .youtube-btn { background:#e74c3c; color:#fff; padding:8px 15px; border-radius:8px; text-decoration:none; }
+</style>
+</head>
+<body>
+
+<header>
+  <i class="fas fa-code shield"></i>
+  <div class="title-text">Software Engineering Roadmap</div>
+  <i class="fas fa-code shield"></i>
+</header>
+
+<div class="roadmap">
+  <div class="timeline-line"></div>
+
+  <!-- Step 1 -->
+  <div class="step">
+    <div class="icon-circle"><i class="fas fa-lightbulb"></i></div>
+    <div class="content">
+      <h3>Programming Foundations</h3>
+      <p>Understanding the basics of programming and computational thinking.</p>
+      <ul>
+        <li>Variables & Data Types</li>
+        <li>Conditionals & Loops</li>
+        <li>Functions & OOP Basics</li>
+        <li>Data Structures & Algorithms</li>
+      </ul>
+      <a class="project-btn" href="#"><i class="fas fa-code"></i>Build Mini Projects</a>
+      <a class="youtube-btn" href="https://www.youtube.com/watch?v=zOjov-2OZ0E" target="_blank">Watch on YouTube</a>
+    </div>
+  </div>
+
+  <!-- Step 2 -->
+  <div class="step">
+    <div class="icon-circle"><i class="fas fa-sitemap"></i></div>
+    <div class="content">
+      <h3>Software Architecture & Design</h3>
+      <p>Learn how to design scalable, maintainable software systems.</p>
+      <ul>
+        <li>SOLID Principles</li>
+        <li>Clean Architecture</li>
+        <li>Design Patterns</li>
+        <li>UML Diagrams</li>
+      </ul>
+      <a class="project-btn" href="#"><i class="fas fa-project-diagram"></i>Design System Diagrams</a>
+      <a class="youtube-btn" href="https://www.youtube.com/watch?v=86QxTvkwG7w" target="_blank">Watch on YouTube</a>
+    </div>
+  </div>
+
+  <!-- Step 3 -->
+  <div class="step">
+    <div class="icon-circle"><i class="fas fa-server"></i></div>
+    <div class="content">
+      <h3>Backend Development</h3>
+      <p>Create APIs, databases, and server-side logic.</p>
+      <ul>
+        <li>REST APIs</li>
+        <li>SQL & NoSQL Databases</li>
+        <li>Authentication & Authorization</li>
+      </ul>
+      <a class="project-btn" href="#"><i class="fas fa-database"></i>Build CRUD App</a>
+      <a class="youtube-btn" href="https://www.youtube.com/watch?v=Oe421EPjeBE" target="_blank">Watch on YouTube</a>
+    </div>
+  </div>
+
+  <!-- Step 4 -->
+  <div class="step">
+    <div class="icon-circle"><i class="fas fa-layer-group"></i></div>
+    <div class="content">
+      <h3>Frontend Development</h3>
+      <p>Build interactive interfaces with modern UI frameworks.</p>
+      <ul>
+        <li>HTML, CSS, JS</li>
+        <li>React / Angular / Vue</li>
+        <li>State Management</li>
+      </ul>
+      <a class="project-btn" href="#"><i class="fas fa-desktop"></i>Create Landing Page</a>
+      <a class="youtube-btn" href="https://www.youtube.com/watch?v=Ke90Tje7VS0" target="_blank">Watch on YouTube</a>
+    </div>
+  </div>
+
+  <!-- Step 5 -->
+  <div class="step">
+    <div class="icon-circle"><i class="fas fa-tools"></i></div>
+    <div class="content">
+      <h3>DevOps & Deployment</h3>
+      <p>Learn how to automate deployment, CI/CD, and environment setup.</p>
+      <ul>
+        <li>Docker & Kubernetes</li>
+        <li>CI/CD Pipelines</li>
+        <li>Cloud Platforms</li>
+      </ul>
+      <a class="project-btn" href="#"><i class="fas fa-cloud-upload-alt"></i>Deploy Your Project</a>
+      <a class="youtube-btn" href="https://www.youtube.com/watch?v=fqMOX6JJhGo" target="_blank">Watch on YouTube</a>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
